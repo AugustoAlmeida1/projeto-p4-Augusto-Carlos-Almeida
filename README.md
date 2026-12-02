@@ -34,3 +34,8 @@
 - **Status:** Concluída  
 - **Descrição:** Implementação do paradigma funcional de gestão e alocação de rotas de entrega com documento de reflexão.
 - **Acesso funcional:** [`funcional/`](funcional/)
+
+### [P4-ETAPA-07] Implementação Lógica
+- **Status:** Concluída  
+- **Descrição:** Implementação do paradigma lógico de gestão e alocação de rotas de entrega com documento de reflexão e consultas da base de dados.
+- **Acesso lógico:** [`logico/`](logico/)

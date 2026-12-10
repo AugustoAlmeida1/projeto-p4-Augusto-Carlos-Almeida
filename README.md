@@ -43,4 +43,4 @@
 ### [P4-ETAPA-08] Comparação entre Funcional e Lógico
 - **Status:** Concluída  
 - **Descrição:** Comparação entre os dois paradigmas com uma análise comparativa de pensamento e modelagem entre eles.
-- **Documentação da etapa:** [`docs/comparacao-funcional-logico.md/`](docs/comparacao-funcional-logico.md)
+- **Documentação da etapa:** [`comparacao-funcional-logico/comparacao-funcional-logico.md/`](comparacao-funcional-logico/comparacao-funcional-logico.md)

@@ -39,3 +39,8 @@
 - **Status:** Concluída  
 - **Descrição:** Implementação do paradigma lógico de gestão e alocação de rotas de entrega com documento de reflexão e consultas da base de dados.
 - **Acesso lógico:** [`logico/`](logico/)
+
+### [P4-ETAPA-08] Comparação entre Funcional e Lógico
+- **Status:** Concluída  
+- **Descrição:** Comparação entre os dois paradigmas com uma análise comparativa de pensamento e modelagem entre eles.
+- **Documentação da etapa:** [`docs/comparacao-funcional-logico.md/`](docs/comparacao-funcional-logico.md)
